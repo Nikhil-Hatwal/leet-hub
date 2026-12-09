@@ -1,7 +1,7 @@
 class Solution {
 public:
      string minWindow(string s, string t) {
-             int minLen = INT_MAX;
+        int minLen = INT_MAX;
         
         /* Variable to store the starting index
         of the minimum length substring */
@@ -52,3 +52,4 @@ public:
         return (sIndex == -1) ? "" : s.substr(sIndex, minLen);
     }
 };
+ 

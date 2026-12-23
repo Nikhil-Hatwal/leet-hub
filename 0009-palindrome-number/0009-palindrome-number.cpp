@@ -1,14 +1,14 @@
 class Solution {
 public:
-    bool isPalindrome(int x) {
-        long long rev_num=0;
-        int dup=x;
-        while(x>0){
-            int s = x%10;
-            x=x/10;
-            rev_num=(rev_num*10)+s;
+    bool isPalindrome(int n) {
+        int dup=n;
+        long rev=0;
+        while(n>0){
+            long s=n%10;
+            rev=(rev*10)+s;
+            n=n/10;
         }
-        if(rev_num==dup) return true;
-        else return false;
+        if(dup==rev) return true;
+        else return false;  
     }
-};  
+};

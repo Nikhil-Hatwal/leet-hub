@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/0410-split-array-largest-sum) |
+| [0678-valid-parenthesis-string](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/0678-valid-parenthesis-string) |
 ## Math
 |  |
 | ------- |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/0344-reverse-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/0451-sort-characters-by-frequency) |
+| [0678-valid-parenthesis-string](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/0678-valid-parenthesis-string) |
 | [0796-rotate-string](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/1021-remove-outermost-parentheses) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0055-jump-game](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/0410-split-array-largest-sum) |
+| [0678-valid-parenthesis-string](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/0678-valid-parenthesis-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/1903-largest-odd-number-in-string) |
 ## Newton's Method
 |  |
@@ -223,11 +226,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/0042-trapping-rain-water) |
 | [0225-implement-stack-using-queues](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/0225-implement-stack-using-queues) |
+| [0678-valid-parenthesis-string](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
+| [0678-valid-parenthesis-string](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Nikhil-Hatwal/leet-hub/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Monotonic Stack
